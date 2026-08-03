@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A+ PRO v2 — Precision FX Indicator</title>
+    <meta
+      name="description"
+      content="A+ PRO v2 is a premium TradingView FX indicator for multi-setup precision — FVG, order blocks, breakout retests, session filters, and risk-managed entries."
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('a-plus-theme')
+          var theme =
+            stored ||
+            (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+          document.documentElement.setAttribute('data-theme', theme)
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark')
+        }
+      })()
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-BiRYtIkt.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-8VaH-P3A.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
